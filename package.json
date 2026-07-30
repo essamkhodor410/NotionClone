@@ -1,0 +1,13 @@
+{
+  "name": "notion-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time collaborative block editor. React + Express + Socket.IO + MySQL.",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "db:setup": "cd server && npm run db:setup",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  }
+}
